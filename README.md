@@ -1,8 +1,6 @@
-# Campus Shortest Path Finder
+Java project that finds shortest walking paths between UW–Madison campus locations using Dijkstra’s algorithm and graph data loaded from a .dot file.
 
-Java project that finds shortest walking paths between UW–Madison campus locations using Dijkstra’s algorithm and graph data loaded from a `.dot` file.
-
-The project models campus buildings as nodes and walking times as weighted directed edges. It can load campus map data, compute shortest paths between two locations, return the locations and travel times along the route, and generate HTML fragments for displaying results. The repo includes graph, backend, and frontend components along with tests. :contentReference[oaicite:0]{index=0} :contentReference[oaicite:1]{index=1} :contentReference[oaicite:2]{index=2}
+The project models campus buildings as nodes and walking times as weighted directed edges. It can load campus map data, compute shortest paths between two locations, return the locations and travel times along the route, and generate HTML fragments for displaying results. The repo includes graph, backend, and frontend components along with tests.
 
 ## Features
 
@@ -37,6 +35,7 @@ The project models campus buildings as nodes and walking times as weighted direc
 In this project, I worked on the shortest-path logic, backend graph loading, frontend HTML generation, and testing.
 
 More specifically, I worked with:
+
 - implementing Dijkstra-based shortest path computation
 - reconstructing paths from predecessor-linked search nodes
 - loading graph data from a DOT file into the backend
